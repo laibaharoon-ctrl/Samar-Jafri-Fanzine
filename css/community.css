@@ -1,0 +1,380 @@
+<style>
+        body {
+            margin: 0;
+            background-color: #111014;
+            color: #f5f5f5;
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+        }
+
+        /* Navigation bar */
+        .topnav {
+            background-color: #211a2d;
+            padding: 8px;
+        }
+
+        .topnav a {
+            color: white;
+            text-decoration: none;
+            padding: 12px 16px;
+            display: inline-block;
+        }
+
+        .topnav a:hover,
+        .topnav a.active {
+            background-color: #49336b;
+        }
+
+        .site-name {
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+
+        /* Main page sections */
+        .welcome {
+            min-height: 470px;
+            display: flex;
+            align-items: center;
+            background-image:
+                linear-gradient(to right, rgba(17,16,20,.94), rgba(17,16,20,.62)),
+                url("../samar-jafri-fanzineassetsimages/Samarcollage.jpg");
+            background-size: cover;
+            background-position: center;
+            padding: 60px 8%;
+        }
+
+        .welcome-text {
+            max-width: 750px;
+        }
+
+        .eyebrow {
+            color: #c4a7f5;
+            font-size: 13px;
+            font-weight: bold;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        h1, h2, h3 {
+            color: #c4a7f5;
+        }
+
+        .welcome h1 {
+            font-size: 48px;
+            line-height: 1.1;
+            margin: 15px 0;
+        }
+
+        .welcome p {
+            color: #dddddd;
+            font-size: 17px;
+            max-width: 700px;
+        }
+
+        .purple-button {
+            display: inline-block;
+            background-color: #7650a8;
+            color: white;
+            padding: 11px 18px;
+            margin: 12px 8px 0 0;
+            text-decoration: none;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-family: Arial, sans-serif;
+            font-size: 14px;
+        }
+
+        .purple-button:hover {
+            background-color: #916ac4;
+        }
+
+        .secondary-button {
+            background-color: transparent;
+            border: 1px solid #8c70b5;
+        }
+
+        .section {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 60px 20px;
+        }
+
+        .section h2 {
+            font-size: 32px;
+            margin: 10px 0;
+        }
+
+        .section-intro {
+            color: #dddddd;
+            max-width: 760px;
+        }
+
+        /* Community cards */
+        .community-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 22px;
+            margin-top: 28px;
+        }
+
+        .community-card {
+            width: 100%;
+            text-align: left;
+            color: white;
+            background-color: #211a2d;
+            border: 1px solid #49385e;
+            border-radius: 5px;
+            padding: 20px;
+            cursor: pointer;
+            font-family: Arial, sans-serif;
+        }
+
+        .community-card:hover {
+            border-color: #c4a7f5;
+            background-color: #2a2038;
+        }
+
+        .community-card img {
+            width: 100%;
+            max-height: 260px;
+            object-fit: contain;
+            display: block;
+            margin-bottom: 18px;
+            border-radius: 4px;
+        }
+
+        .tag {
+            color: #c4a7f5;
+            font-size: 12px;
+            font-weight: bold;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+        }
+
+        .community-card h3 {
+            font-size: 23px;
+            margin: 10px 0;
+        }
+
+        .community-card p {
+            color: #dddddd;
+        }
+
+        .board-link {
+            display: inline-block;
+            color: #c4a7f5;
+            font-size: 13px;
+            font-weight: bold;
+            letter-spacing: 1px;
+            margin-top: 8px;
+        }
+
+        /* Form popup */
+        .interactive-modal {
+            display: none;
+            position: fixed;
+            z-index: 10000;
+            inset: 0;
+            background-color: rgba(0,0,0,.82);
+            padding: 20px;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .interactive-modal.open {
+            display: flex;
+        }
+
+        .modal-panel {
+            width: 100%;
+            max-width: 620px;
+            max-height: 90vh;
+            overflow-y: auto;
+            background-color: #211a2d;
+            border: 1px solid #7650a8;
+            border-radius: 6px;
+            padding: 25px;
+        }
+
+        .modal-close {
+            float: right;
+            background: transparent;
+            border: 1px solid #8c70b5;
+            color: white;
+            border-radius: 50%;
+            width: 35px;
+            height: 35px;
+            cursor: pointer;
+            font-size: 18px;
+        }
+
+        label {
+            display: block;
+            margin: 14px 0 6px;
+            color: #eee8ff;
+            font-weight: bold;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 11px;
+            background-color: #111014;
+            color: white;
+            border: 1px solid #59466f;
+            border-radius: 4px;
+            font-family: Arial, sans-serif;
+            font-size: 14px;
+        }
+
+        textarea {
+            min-height: 110px;
+            resize: vertical;
+        }
+
+        .notice, .small {
+            color: #c8bfd5;
+            font-size: 13px;
+        }
+
+        .callout {
+            border-left: 3px solid #7650a8;
+            padding: 15px 18px;
+            background-color: #171322;
+            margin-top: 20px;
+            color: #dddddd;
+        }
+
+        /* Quiz */
+        .quiz-section {
+            background-color: #171322;
+            max-width: none;
+        }
+
+        .quiz-inner {
+            max-width: 1100px;
+            margin: auto;
+            padding: 0 20px;
+        }
+
+        .quiz-container {
+            max-width: 850px;
+            background-color: #211a2d;
+            border: 1px solid #49385e;
+            border-radius: 5px;
+            padding: 25px;
+            margin-top: 25px;
+        }
+
+        .quiz-question {
+            padding: 18px 0;
+            border-bottom: 1px solid #49385e;
+        }
+
+        .quiz-question h3 {
+            color: #f5f5f5;
+            font-family: Arial, sans-serif;
+            font-size: 16px;
+            line-height: 1.5;
+        }
+
+        .quiz-options {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 10px;
+        }
+
+        .quiz-option {
+            background-color: #171322;
+            color: white;
+            border: 1px solid #59466f;
+            padding: 11px;
+            border-radius: 4px;
+            cursor: pointer;
+            text-align: left;
+            font-family: Arial, sans-serif;
+        }
+
+        .quiz-option:hover,
+        .quiz-option.selected {
+            background-color: #49336b;
+            border-color: #c4a7f5;
+        }
+
+        .quiz-option.correct {
+            border-color: #4ade80;
+            background-color: #173522;
+        }
+
+        .quiz-option.incorrect {
+            border-color: #f87171;
+            background-color: #421f2a;
+        }
+
+        .quiz-option:disabled {
+            cursor: default;
+        }
+
+        .quiz-feedback {
+            color: #dddddd;
+            font-size: 13px;
+            min-height: 18px;
+        }
+
+        .quiz-result {
+            display: none;
+            margin-top: 20px;
+            padding: 18px;
+            border-left: 3px solid #7650a8;
+            background-color: #171322;
+        }
+
+        .quiz-result h3 {
+            margin-top: 0;
+        }
+
+        footer {
+            background-color: #211a2d;
+            color: #cccccc;
+            text-align: center;
+            padding: 22px;
+            font-size: 13px;
+        }
+
+        @media screen and (max-width: 700px) {
+            .community-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .welcome {
+                min-height: 420px;
+                padding: 45px 22px;
+            }
+
+            .welcome h1 {
+                font-size: 36px;
+            }
+
+            .section {
+                padding: 45px 18px;
+            }
+
+            .quiz-inner {
+                padding: 0 18px;
+            }
+
+            .quiz-options {
+                grid-template-columns: 1fr;
+            }
+
+            .quiz-container,
+            .modal-panel {
+                padding: 18px;
+            }
+
+            .topnav a {
+                padding: 9px;
+                font-size: 13px;
+            }
+        }
+    </style>

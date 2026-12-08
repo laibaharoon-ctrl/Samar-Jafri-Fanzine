@@ -1,0 +1,317 @@
+ <style>
+        body {
+            margin: 0;
+            background-color: #111014;
+            color: #f5f5f5;
+            font-family: Arial, sans-serif;
+        }
+
+        .topnav {
+            background-color: #211a2d;
+            padding: 8px;
+        }
+
+        .topnav a {
+            color: white;
+            text-decoration: none;
+            padding: 12px 16px;
+            display: inline-block;
+        }
+
+        .topnav a:hover {
+            background-color: #49336b;
+        }
+
+        .site-name {
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+
+        .welcome {
+            max-width: 1100px;
+            margin: 45px auto;
+            padding: 20px;
+        }
+
+        .welcome-text {
+            padding: 35px 25px;
+        }
+
+        .welcome h1 {
+            color: #c4a7f5;
+            font-size: 42px;
+            margin-bottom: 15px;
+        }
+
+        .welcome p {
+            color: #dddddd;
+            font-size: 17px;
+            line-height: 1.7;
+        }
+
+        .main-photo {
+            width: 100%;
+            max-height: 430px;
+            object-fit: cover;
+            border-radius: 5px;
+        }
+
+        .explore-button {
+            display: inline-block;
+            background-color: #7650a8;
+            color: white;
+            padding: 11px 18px;
+            margin-top: 12px;
+            text-decoration: none;
+            border-radius: 4px;
+        }
+
+        .explore-button:hover {
+            background-color: #916ac4;
+        }
+
+        .section {
+            max-width: 1100px;
+            margin: 25px auto 55px;
+            padding: 20px;
+        }
+
+        .section h2 {
+            color: #c4a7f5;
+            font-size: 30px;
+            margin-bottom: 10px;
+        }
+
+        .section-intro {
+            color: #dddddd;
+            line-height: 1.6;
+        }
+
+        .featured-card {
+            background-color: #211a2d;
+            border: 1px solid #49385e;
+            padding: 22px;
+            margin-top: 25px;
+            border-radius: 5px;
+            overflow: hidden;
+        }
+
+        .featured-cover {
+            width: 100%;
+            max-width: 260px;
+            display: block;
+            margin: 0 auto;
+            border-radius: 4px;
+        }
+
+        .featured-card h3 {
+            color: #c4a7f5;
+            font-size: 28px;
+            margin-bottom: 5px;
+        }
+
+        .artist-name {
+            color: #dddddd;
+            margin-top: 0;
+        }
+
+        .track-tag {
+            color: #c4a7f5;
+            font-size: 12px;
+            font-weight: bold;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        /* YouTube links replace downloaded audio files */
+        .youtube-link {
+            display: inline-block;
+            color: #ffffff;
+            background-color: #7650a8;
+            text-decoration: none;
+            padding: 9px 13px;
+            margin: 5px 0 10px;
+            border-radius: 4px;
+            font-weight: bold;
+        }
+
+        .youtube-link:hover {
+            background-color: #916ac4;
+            text-decoration: none;
+        }
+
+        /* Equal-height song card layout */
+        #discography .song-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            grid-auto-rows: 1fr;
+            gap: 20px;
+            margin-top: 10px;
+        }
+
+        #discography .song-column {
+            min-width: 0;
+            display: flex;
+        }
+
+        .song-card {
+            background-color: #211a2d;
+            border: 1px solid #49385e;
+            padding: 18px;
+            width: 100%;
+            height: 100%;
+            box-sizing: border-box;
+            border-radius: 5px;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .song-cover {
+            display: block;
+            width: 100%;
+            aspect-ratio: 1 / 1;
+            object-fit: cover;
+            border-radius: 4px;
+        }
+
+        .song-info {
+            display: flex;
+            flex-direction: column;
+            flex: 1;
+        }
+
+        .song-info h3 {
+            color: #c4a7f5;
+            font-size: 23px;
+            line-height: 1.3;
+            min-height: 30px;
+            margin: 8px 0 5px;
+        }
+
+        .song-info p {
+            color: #dddddd;
+            line-height: 1.6;
+        }
+
+        .song-category {
+            color: #c4a7f5 !important;
+            font-size: 12px;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 4px;
+        }
+
+        .song-info .artist-name {
+            min-height: 26px;
+            margin-bottom: 5px;
+        }
+
+        details {
+            color: #c4a7f5;
+            margin-top: auto;
+            padding-top: 10px;
+            cursor: pointer;
+        }
+
+        details p {
+            color: #dddddd !important;
+            font-size: 14px;
+        }
+
+        .journey-card {
+            background-color: #211a2d;
+            border: 1px solid #49385e;
+            padding: 22px;
+            margin-bottom: 16px;
+            min-height: 125px;
+            border-radius: 5px;
+        }
+
+        .journey-card h3 {
+            color: #c4a7f5;
+            font-size: 22px;
+            margin-top: 0;
+        }
+
+        .journey-card p {
+            color: #dddddd;
+        }
+
+        .journey-card a {
+            color: #c4a7f5;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .journey-card a:hover {
+            text-decoration: underline;
+        }
+
+        .filter-row {
+            margin: 25px auto 30px;
+        }
+
+        .filter-button {
+            background-color: #211a2d;
+            color: #f5f5f5;
+            border: 1px solid #7650a8;
+            padding: 10px 17px;
+            margin: 5px;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 14px;
+        }
+
+        .filter-button:hover,
+        .filter-button.selected {
+            background-color: #7650a8;
+            color: white;
+        }
+
+        footer {
+            background-color: #211a2d;
+            color: #cccccc;
+            text-align: center;
+            padding: 22px;
+            font-size: 13px;
+        }
+
+        footer a {
+            color: #c4a7f5;
+        }
+
+        @media screen and (max-width: 900px) {
+            #discography .song-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+        }
+
+        @media screen and (max-width: 600px) {
+            .topnav a {
+                padding: 10px;
+                font-size: 14px;
+            }
+
+            .welcome {
+                margin: 20px auto;
+            }
+
+            .welcome-text {
+                padding: 15px 5px;
+            }
+
+            .welcome h1 {
+                font-size: 32px;
+            }
+
+            .main-photo {
+                max-height: 350px;
+            }
+
+            #discography .song-grid {
+                grid-template-columns: 1fr;
+                grid-auto-rows: auto;
+            }
+        }
+    </style>

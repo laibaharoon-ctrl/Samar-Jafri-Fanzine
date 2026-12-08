@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Fanzine Hub — Samar Jafri fan-made fanzine page.">
+    <title>Fanzine Hub | Samar Jafri Fanzine</title>
+
+    <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/community.css">
+   </head>
+
+<body>
+
+    <!-- Navigation -->
+    <div class="topnav w3-center">
+        <a href="homepage.html" class="site-name">SAMAR JAFRI FANZINE</a>
+        <a href="music.html">Music</a>
+        <a href="acting.html">Acting</a>
+        <a href="artist.html">The Artist</a>
+        <a href="community.html" class="active">Fanzine Hub</a>
+    </div>
+
+    <!-- Hero section -->
+    <div class="welcome">
+        <div class="welcome-text">
+            <div class="eyebrow">The fan-made space</div>
+            <h1>Welcome to the<br><span>Fanzine Hub.</span></h1>
+            <p>
+                A creative corner for fans to share their favourite Samar Jafri
+                songs and the screen moments they will always remember.
+            </p>
+            <a class="purple-button" href="#community-boards">Explore Community Boards</a>
+            <a class="purple-button secondary-button" href="music.html">Find a song</a>
+        </div>
+    </div>
+
+    <!-- Community boards -->
+    <section class="section" id="community-boards">
+        <div class="eyebrow">Community boards</div>
+        <h2>Made for <span>fans.</span></h2>
+        <p class="section-intro">
+            Every fan has a song they love and a scene they remember.
+            Choose a board below and share your thoughts with us.
+        </p>
+
+        <div class="community-grid">
+
+            <button class="community-card" type="button" onclick="openBoard('song')">
+                <img src="samar-jafri-fanzineassetsimages/samar1.jpg" alt="Samar Jafri music">
+                <span class="tag">Song on repeat</span>
+                <h3>Songs That Stay With Us</h3>
+                <p>
+                    Which Samar Jafri song do you keep coming back to?
+                    Tell us your favourite and why you love it.
+                </p>
+                <span class="board-link">SHARE YOUR SONG &rarr;</span>
+            </button>
+
+            <button class="community-card" type="button" onclick="openBoard('scene')">
+                <img src="samar-jafri-fanzineassetsimages/samarr.jpg" alt="Samar Jafri on screen">
+                <span class="tag">Favourite moment</span>
+                <h3>A Scene I'll Never Forget</h3>
+                <p>
+                    Was there a scene or performance that stayed in your mind?
+                    Tell us which moment made an impression on you.
+                </p>
+                <span class="board-link">SHARE YOUR MOMENT &rarr;</span>
+            </button>
+
+        </div>
+    </section>
+
+    <!-- Contribution form popup -->
+    <div id="boardModal" class="interactive-modal">
+        <div class="modal-panel">
+            <button type="button" class="modal-close" onclick="closeBoard()" aria-label="Close form">×</button>
+
+            <div class="eyebrow">Your voice matters</div>
+            <h2 id="boardTitle">Share with the community</h2>
+            <p id="boardDescription" class="section-intro"></p>
+
+            <form id="boardForm">
+                <label for="displayName">Display name (optional)</label>
+                <input type="text" id="displayName" maxlength="40" placeholder="Your name or nickname">
+
+                <div id="songFields">
+                    <label for="songName">Song name</label>
+                    <input type="text" id="songName" maxlength="100" placeholder="e.g. Khasara">
+
+                    <label for="songReason">Why is this song special to you?</label>
+                    <textarea id="songReason" maxlength="500" placeholder="Tell us what you love about this song..."></textarea>
+                </div>
+
+                <div id="sceneFields" style="display:none;">
+                    <label for="dramaName">Drama or show name</label>
+                    <input type="text" id="dramaName" maxlength="100" placeholder="Enter the drama or show">
+
+                    <label for="sceneDescription">Describe the scene</label>
+                    <textarea id="sceneDescription" maxlength="700" placeholder="Tell us about the scene that stayed with you..."></textarea>
+
+                    <label for="sceneReason">What made it memorable? (optional)</label>
+                    <textarea id="sceneReason" maxlength="300" placeholder="Tell us why you remember it..."></textarea>
+                </div>
+
+                <button class="purple-button" type="submit">Preview my contribution</button>
+                <p class="notice">
+                    This is a demonstration. Your contribution is previewed in
+                    your browser and is not published to a shared website.
+                </p>
+            </form>
+
+            <div id="boardPreview" class="callout" style="display:none;" aria-live="polite"></div>
+        </div>
+    </div>
+
+    <!-- Samar Jafri quiz -->
+    <section class="section quiz-section" id="samar-quiz">
+        <div class="quiz-inner">
+            <div class="eyebrow">Test your knowledge</div>
+            <h2>How well do you know <span>Samar Jafri?</span></h2>
+            <p class="section-intro">
+                Think you know his music and acting career?
+                Take this quiz and find out how much of a Samar Jafri fan you are!
+            </p>
+
+            <div class="quiz-container">
+                <div id="quizQuestions">
+
+                    <div class="quiz-question" data-answer="B">
+                        <h3>01. What character did Samar Jafri play in the drama Mayi Ri?</h3>
+                        <div class="quiz-options">
+                            <button class="quiz-option" data-value="A">Wali Jahangir</button>
+                            <button class="quiz-option" data-value="B">Fakhir Zaheer</button>
+                            <button class="quiz-option" data-value="C">Anwar</button>
+                            <button class="quiz-option" data-value="D">Raja</button>
+                        </div>
+                        <p class="quiz-feedback"></p>
+                    </div>
+
+                    <div class="quiz-question" data-answer="C">
+                        <h3>02. Which film marked Samar Jafri's film debut?</h3>
+                        <div class="quiz-options">
+                            <button class="quiz-option" data-value="A">Parwarish</button>
+                            <button class="quiz-option" data-value="B">Mayi Ri</button>
+                            <button class="quiz-option" data-value="C">Na Baligh Afraad</button>
+                            <button class="quiz-option" data-value="D">Hum Dono</button>
+                        </div>
+                        <p class="quiz-feedback"></p>
+                    </div>
+
+                    <div class="quiz-question" data-answer="A">
+                        <h3>03. Which character did Samar play in Parwarish?</h3>
+                        <div class="quiz-options">
+                            <button class="quiz-option" data-value="A">Wali Jahangir</button>
+                            <button class="quiz-option" data-value="B">Fakhir Zaheer</button>
+                            <button class="quiz-option" data-value="C">Fakhar</button>
+                            <button class="quiz-option" data-value="D">Raja</button>
+                        </div>
+                        <p class="quiz-feedback"></p>
+                    </div>
+
+                    <div class="quiz-question" data-answer="D">
+                        <h3>04. Which singer collaborated with Samar Jafri on the song Khasara?</h3>
+                        <div class="quiz-options">
+                            <button class="quiz-option" data-value="A">Aashir Wajahat</button>
+                            <button class="quiz-option" data-value="B">Rovalio</button>
+                            <button class="quiz-option" data-value="C">Ali Zafar</button>
+                            <button class="quiz-option" data-value="D">Abdul Hannan</button>
+                        </div>
+                        <p class="quiz-feedback"></p>
+                    </div>
+
+                    <div class="quiz-question" data-answer="B">
+                        <h3>05. Which drama features Samar Jafri's song Main Rahun?</h3>
+                        <div class="quiz-options">
+                            <button class="quiz-option" data-value="A">Mayi Ri</button>
+                            <button class="quiz-option" data-value="B">Parwarish</button>
+                            <button class="quiz-option" data-value="C">Hum Dono</button>
+                            <button class="quiz-option" data-value="D">Raja London Ka</button>
+                        </div>
+                        <p class="quiz-feedback"></p>
+                    </div>
+
+                </div>
+
+                <button class="purple-button" type="button" id="checkQuiz">Check my answers</button>
+                <button class="purple-button secondary-button" type="button" id="resetQuiz">Try again</button>
+
+                <div class="quiz-result" id="quizResult" aria-live="polite">
+                    <h3 id="quizScore"></h3>
+                    <p id="quizMessage"></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        Independent, non-commercial fan-made fanzine.<br>
+        Created for fans · Not an official website.
+    </footer>
+
+    <script src="js/community.js"></script>
+</body>
+</html>

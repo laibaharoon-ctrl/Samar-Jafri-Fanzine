@@ -1,0 +1,275 @@
+ <style>
+        body {
+            margin: 0;
+            background-color: #111014;
+            color: #f5f5f5;
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+        }
+
+        /* Navigation bar */
+        .topnav {
+            background-color: #211a2d;
+            padding: 8px;
+        }
+
+        .topnav a {
+            color: white;
+            text-decoration: none;
+            padding: 12px 16px;
+            display: inline-block;
+        }
+
+        .topnav a:hover,
+        .topnav a.active {
+            background-color: #49336b;
+        }
+
+        .site-name {
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+
+        /* Main page layout */
+        .welcome {
+            min-height: 520px;
+            display: flex;
+            align-items: center;
+            background-image: linear-gradient(to right, rgba(17,16,20,.96), rgba(17,16,20,.65), rgba(17,16,20,.25)),
+                              url("../samar-jafri-fanzineassetsimages/Samar-Jafri.jpg");
+            background-size: cover;
+            background-position: center 30%;
+            padding: 65px 8%;
+        }
+
+        .welcome-text {
+            max-width: 700px;
+        }
+
+        .eyebrow {
+            color: #c4a7f5;
+            font-size: 13px;
+            font-weight: bold;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        h1, h2, h3 {
+            color: #c4a7f5;
+        }
+
+        .welcome h1 {
+            font-size: 48px;
+            line-height: 1.1;
+            margin: 15px 0;
+        }
+
+        .welcome p {
+            color: #dddddd;
+            font-size: 17px;
+            line-height: 1.7;
+        }
+
+        .purple-button {
+            display: inline-block;
+            background-color: #7650a8;
+            color: white;
+            padding: 11px 18px;
+            margin-top: 12px;
+            text-decoration: none;
+            border-radius: 4px;
+        }
+
+        .purple-button:hover {
+            background-color: #916ac4;
+        }
+
+        .section {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 65px 20px;
+        }
+
+        .section h2 {
+            font-size: 32px;
+            margin: 10px 0;
+        }
+
+        .section-intro,
+        .section p {
+            color: #dddddd;
+        }
+
+        /* Introduction */
+        .intro-layout {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 35px;
+            align-items: center;
+        }
+
+        .intro-image {
+            height: 400px;
+        }
+
+        .intro-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center 25%;
+            border-radius: 5px;
+        }
+
+        /* Photo gallery */
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: 1.2fr .8fr;
+            gap: 18px;
+            align-items: stretch;
+        }
+
+        .gallery-main img {
+            width: 100%;
+            height: 440px;
+            object-fit: contain;
+            background-color: #171322;
+            border-radius: 5px;
+        }
+
+        .gallery-side {
+            display: grid;
+            grid-template-rows: 1fr 1fr;
+            gap: 18px;
+        }
+
+        .gallery-side img {
+            width: 100%;
+            height: 210px;
+            object-fit: cover;
+            object-position: center 25%;
+            border-radius: 5px;
+        }
+
+        .gallery-caption {
+            color: #bfb5d1;
+            font-size: 13px;
+            margin-top: 5px;
+        }
+
+        /* Editorial cards */
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .info-card {
+            background-color: #211a2d;
+            border: 1px solid #49385e;
+            border-radius: 5px;
+            padding: 22px;
+        }
+
+        .info-card h3 {
+            font-size: 21px;
+            margin: 10px 0;
+        }
+
+        .info-card p {
+            color: #dddddd;
+            line-height: 1.6;
+        }
+
+        .info-icon {
+            color: #c4a7f5;
+            font-size: 25px;
+        }
+
+        /* Interview feature */
+        .feature-layout {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 35px;
+            align-items: center;
+        }
+
+        .feature-layout img {
+            width: 100%;
+            aspect-ratio: 16 / 9;
+            object-fit: cover;
+            border-radius: 5px;
+        }
+
+        /* Closing section and footer */
+        .closing {
+            text-align: center;
+            padding: 70px 20px;
+            background-color: #211a2d;
+        }
+
+        .closing h2 {
+            max-width: 700px;
+            margin: 12px auto;
+            font-size: 34px;
+        }
+
+        .closing p {
+            max-width: 650px;
+            margin: 0 auto;
+            color: #dddddd;
+        }
+
+        footer {
+            background-color: #211a2d;
+            color: #cccccc;
+            text-align: center;
+            padding: 22px;
+            font-size: 13px;
+        }
+
+        @media screen and (max-width: 800px) {
+            .intro-layout,
+            .feature-layout,
+            .gallery-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .gallery-side {
+                grid-template-columns: 1fr 1fr;
+                grid-template-rows: 1fr;
+            }
+
+            .info-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        @media screen and (max-width: 600px) {
+            .topnav a {
+                padding: 10px;
+                font-size: 14px;
+            }
+
+            .welcome {
+                min-height: 450px;
+                padding: 45px 22px;
+            }
+
+            .welcome h1 {
+                font-size: 36px;
+            }
+
+            .section {
+                padding: 45px 18px;
+            }
+
+            .info-grid,
+            .gallery-side {
+                grid-template-columns: 1fr;
+            }
+
+            .gallery-main img {
+                height: 320px;
+            }
+        }
+    </style>

@@ -1,0 +1,214 @@
+<style>
+        body {
+            margin: 0;
+            background-color: #111014;
+            color: #f5f5f5;
+            font-family: Arial, sans-serif;
+        }
+
+        /* Navigation bar */
+        .topnav {
+            background-color: #211a2d;
+            padding: 8px;
+        }
+
+        .topnav a {
+            color: white;
+            text-decoration: none;
+            padding: 12px 16px;
+            display: inline-block;
+        }
+
+        .topnav a:hover {
+            background-color: #49336b;
+        }
+
+        .site-name {
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+
+        /* Main introduction */
+        .welcome {
+            max-width: 1100px;
+            margin: 45px auto;
+            padding: 20px;
+        }
+
+        .welcome-text {
+            padding: 35px 25px;
+        }
+
+        .welcome h1 {
+            color: #c4a7f5;
+            font-size: 42px;
+            margin-bottom: 15px;
+        }
+
+        .welcome p {
+            color: #dddddd;
+            font-size: 17px;
+            line-height: 1.7;
+        }
+
+        .main-photo {
+            width: 100%;
+            max-height: 430px;
+            object-fit: cover;
+            border-radius: 5px;
+        }
+
+        .explore-button {
+            display: inline-block;
+            background-color: #7650a8;
+            color: white;
+            padding: 11px 18px;
+            margin-top: 12px;
+            text-decoration: none;
+            border-radius: 4px;
+        }
+
+        .explore-button:hover {
+            background-color: #916ac4;
+        }
+
+        /* Links to the other pages */
+        .page-links {
+            max-width: 1100px;
+            margin: 25px auto 55px;
+            padding: 20px;
+        }
+
+        .page-card {
+            background-color: #211a2d;
+            border: 1px solid #49385e;
+            padding: 22px;
+            margin-bottom: 16px;
+            min-height: 125px;
+            border-radius: 5px;
+        }
+
+        .page-card h2 {
+            color: #c4a7f5;
+            font-size: 23px;
+            margin-top: 0;
+        }
+
+        .page-card p {
+            color: #dddddd;
+        }
+
+        .page-card a {
+            color: #c4a7f5;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .page-card a:hover {
+            text-decoration: underline;
+        }
+
+        /* Listen and discover - featured song */
+        .track-section {
+            max-width: 1100px;
+            margin: 20px auto 60px;
+            padding: 20px;
+        }
+
+        .track-section h2 {
+            color: #c4a7f5;
+            font-size: 30px;
+            margin-bottom: 10px;
+        }
+
+        .track-intro {
+            color: #dddddd;
+            line-height: 1.6;
+        }
+
+        .track-card {
+            background-color: #211a2d;
+            border: 1px solid #49385e;
+            border-radius: 5px;
+            padding: 22px;
+            margin-top: 25px;
+        }
+
+        .track-cover {
+            width: 100%;
+            max-width: 260px;
+            display: block;
+            margin: 0 auto;
+            border-radius: 4px;
+        }
+
+        .track-details h3 {
+            color: #c4a7f5;
+            font-size: 28px;
+            margin-bottom: 5px;
+        }
+
+        .track-artist {
+            color: #dddddd;
+            margin-top: 0;
+        }
+
+        .track-tag {
+            color: #c4a7f5;
+            font-size: 12px;
+            font-weight: bold;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        .track-card audio {
+            width: 100%;
+            margin: 15px 0;
+        }
+
+        .track-link {
+            color: #c4a7f5;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        .track-link:hover {
+            text-decoration: underline;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #211a2d;
+            color: #cccccc;
+            text-align: center;
+            padding: 22px;
+            font-size: 13px;
+        }
+
+        @media screen and (max-width: 600px) {
+            .topnav a {
+                padding: 10px;
+                font-size: 14px;
+            }
+
+            .welcome {
+                margin: 20px auto;
+            }
+
+            .welcome-text {
+                padding: 15px 5px;
+            }
+
+            .welcome h1 {
+                font-size: 32px;
+            }
+
+            .main-photo {
+                max-height: 350px;
+            }
+        }
+html, body {
+    background-color: #111014 !important;
+    min-height: 100%;
+}
+    </style>
